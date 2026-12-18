@@ -69,6 +69,7 @@ export const projects: Project[] = [
       'JWT',
     ],
     links: {
+      live: 'https://leavemanagement-employee.vercel.app/',
       github: 'https://github.com/Suryansh1714/Assignment6',
     },
   },
@@ -104,6 +105,7 @@ export const projects: Project[] = [
       'JWT',
     ],
     links: {
+      live: 'https://leavemanagement-employee.vercel.app/',
       github: 'https://github.com/Suryansh1714/Assignment6',
     },
   },
