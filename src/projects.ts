@@ -52,6 +52,7 @@ export const projects: Project[] = [
       'JWT',
     ],
     links: {
+      live: 'https://bloodbank-eight-brown.vercel.app/',
       github: 'https://github.com/Suryansh1714/bloodbank',
     },
   },
